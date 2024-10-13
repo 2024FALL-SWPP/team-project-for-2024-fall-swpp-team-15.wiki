@@ -6,3 +6,4 @@ Welcome to the team-project-for-2024-fall-swpp-team-15 wiki!
 - [10/2](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-15/wiki/[회의록]-10.02)
 - [10/6](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-15/wiki/[회의록]-10.06)
 - [10/10](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-15/wiki/[회의록]-10.10)
+- [10/13](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-15/wiki/[회의록]-10.13)
