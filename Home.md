@@ -2,6 +2,7 @@ Welcome to the team-project-for-2024-fall-swpp-team-15 wiki!
 
 - [프로젝트 제안서 양식](https://docs.google.com/document/d/1jlrWHs664BmMbF1k4-a6UgoxtIFoCsqBhZvgHAIwImA/edit#heading=h.csqyms3ia68m)
 - [프로젝트 제안서 (~10/13)](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-15/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%A0%9C%EC%95%88%EC%84%9C-(~10-13))
+- [프로젝트 제안서 (google docs)](https://docs.google.com/document/d/1hSVmRf5tYkfWSojrnHTImBPJxwjYISjHTQssNbLA6Vw/edit?tab=t.0)
 
 ## 회의록
 - [10/2](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-15/wiki/[회의록]-10.02)
