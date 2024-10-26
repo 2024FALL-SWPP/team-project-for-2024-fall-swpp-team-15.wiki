@@ -1,4 +1,4 @@
-## Getting Started
+## 🍕 Getting Started
 - [Home](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-15/wiki)
 - [Quickstart]()
 
