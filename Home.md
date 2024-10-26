@@ -1,1 +1,7 @@
-2024년 2학기 소프트웨어 개발의 원리와 실습 프로젝트 _**요개원실**_의 위키문서입니다.
+2024년 2학기 소프트웨어 개발의 원리와 실습 프로젝트 **요개원실**의 위키문서입니다.
+
+🖨️ 제출물
+- [1차 개발계획서](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-15/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%A0%9C%EC%95%88%EC%84%9C-(~10-13))
+- [1차 개발계획서 (google docs)](https://docs.google.com/document/d/1hSVmRf5tYkfWSojrnHTImBPJxwjYISjHTQssNbLA6Vw/edit?tab=t.0)
+- [세부 개발계획서](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-15/wiki/%EC%B5%9C%EC%A2%85-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%A0%9C%EC%95%88%EC%84%9C(~10.22))
+- [세부 개발계획서 (google docs)]
