@@ -22,3 +22,4 @@
    - [10/18](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-15/wiki/[회의록]-10.18)
    - [10/19](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-15/wiki/[회의록]-10.19)
    - [10/20](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-15/wiki/[회의록]-10.20)
+   - [10/26](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-15/wiki/[회의록]-10.26)
